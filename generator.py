@@ -9,12 +9,12 @@ load_dotenv()
 
 # Initialize the client pointing to Google's OpenAI-compatible endpoint
 client = OpenAI(
-    base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
-    api_key=os.getenv("GEMINI_API_KEY"),
+    base_url="https://api.groq.com/openai/v1",
+    api_key=os.getenv("GROQ_API_KEY"),
 )
 
-# Use the Gemini model defined in .env as the primary target
-PRIMARY_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+PRIMARY_MODEL = os.getenv("GROQ_MODEL", "llama-3.2-11b-vision-preview")
+MODELS_TO_TRY = [PRIMARY_MODEL]
 
 
 def generate_questions(source_data: dict, question_counts: dict) -> dict:
