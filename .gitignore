@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+.venv/
+ENV/
+
+# Local environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Operating system files
+.DS_Store
+Thumbs.dbs
