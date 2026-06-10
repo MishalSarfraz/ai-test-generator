@@ -13,7 +13,7 @@ client = OpenAI(
     api_key=os.getenv("GROQ_API_KEY"),
 )
 
-PRIMARY_MODEL = os.getenv("GROQ_MODEL", "llama-3.2-11b-vision-preview")
+PRIMARY_MODEL = os.getenv("GROQ_MODEL", "meta-llama/llama-4-scout-17b-16e-instruct")
 MODELS_TO_TRY = [PRIMARY_MODEL]
 
 
